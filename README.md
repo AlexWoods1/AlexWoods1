@@ -36,6 +36,7 @@ I'm a Cognitive Science (Machine Learning and Neural Computation) and Applied Ma
 - **[SuperSmallModel](https://github.com/AlexWoods1/SuperSmallModel)** · ~1M-parameter GPT from scratch in PyTorch
 - **[EEG Lie Detection](https://github.com/AlexWoods1/Cogs_189_Project)** · Group project: real-time EEG GUI and an 8-channel classifier at 75% accuracy
 - **[EMG Flappy Bird](https://github.com/AlexWoods1/EMGflappybird)** · EMG-controlled Flappy Bird (UCSD BENG 152)
+- **[Path Choice](https://github.com/AlexWoods1/Cogs-118D-Final-Project)** · [presentation](https://youtu.be/mnNgJO6ct6U) · [task](https://cogs-118d-maze-pilot.vercel.app/) · COGS 118D: two routes flash on a 6×6 board; the participant walks the chosen route from memory
 - **[TritonDefense](https://github.com/AlexWoods1/TritonDefense)** · C++ mobile CCTV robot with live video and YOLO person detection
 - **[Wingman](https://github.com/draande/DS3-Hacktoberfest-Project)** · Smart-glasses presentation coach (DS3 Hacktoberfest)
 
